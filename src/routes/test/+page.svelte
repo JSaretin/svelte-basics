@@ -1,11 +1,13 @@
 <!-- functionality -->
 <script lang="ts">
+    // make the test divide instead of addition
 </script>
 
 <!-- Display -->
 <div class="max-w-2xl w-full mx-auto text-2xl">
     <div class="font-bold text-4xl mt-10">
         <!-- display numbers -->
+        <!-- make the test divide instead of addition -->
     </div>
 
     <div class="flex flex-col gap-4 mt-10">
