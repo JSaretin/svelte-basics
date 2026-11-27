@@ -8,7 +8,7 @@
         result = enteredNumber * 2;
     }
 
-    let student1 = "John";
+    let student1 = "Mark";
     let student2 = "James";
 
     let student1Age = 13;
