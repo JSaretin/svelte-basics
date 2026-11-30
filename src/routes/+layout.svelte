@@ -14,6 +14,11 @@
 	<a href="/"> Home</a>
 	<a href="/calculator"> Calculator</a>
 	<a href="/test"> Test</a>
+	<a href="/test-precious"> Test Precious</a>
+	<a href="/test-christian"> Test Christian</a>
+	<a href="/conditional"> Conditional</a>
+	<a href="/conditional-precious"> Conditional Precious</a>
+	<a href="/condition-test"> Condition Test</a>
 </div>
 
 {@render children()}
