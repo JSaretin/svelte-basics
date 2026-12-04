@@ -5,6 +5,23 @@
 
     // create a function that set userIsLoggedIn to true if the typed username is
     // "Jsaretin" and password is "1234567890"
+    function displayform() {
+        showFrom = true;
+    }
+    let Username = $state("")
+    let Password = $state("")
+    
+    function checkuserIsLoggedIn() {
+        if (Username == "Jsaretin" && Password == "1234567890"){
+           userIsLoggedIn = true; 
+        }
+    }
+    function userLoggedOut(){
+     userIsLoggedIn = false;
+     showFrom = false;
+     Username = ""
+     Password = ""   
+    }
 
     let name = $state("John Osaretin");
 
@@ -56,29 +73,29 @@
             </div>
             <div class="mt-10">
                 <!-- when the logout button is click, call a function that set userIsLoggedIn to false -->
-                <button class="bg-red-600 p-2 rounded-md text-sm">logout</button
+                <button onclick={userLoggedOut} class="bg-red-600 p-2 rounded-md text-sm">logout</button
                 >
             </div>
         </div>
     {:else}
         <div class="">
             <!-- when user click this button, call a fuction that will display the login  form -->
-            <button class="bg-blue-600 p-2 rounded-md text-sm">login</button>
+            <button onclick={displayform} class="bg-blue-600 p-2 rounded-md text-sm">login</button>
         </div>
 
         {#if showFrom}
             <div class=" flex flex-col gap-4 mt-10">
                 <div class="">
                     Username
-                    <input type="text" class="bg-gray-200" />
+                    <input type="text" class="bg-gray-200"bind:value={Username} />
                 </div>
                 <div class="">
                     Password
-                    <input type="password" class="bg-gray-200" />
+                    <input type="password" class="bg-gray-200"bind:value={Password} />
                 </div>
 
                 <!-- when  user click this button, call a function that will authenticate the user-->
-                <button class="bg-blue-600 p-2 w-fit rounded-md text-sm"
+                <button onclick={checkuserIsLoggedIn} class="bg-blue-600 p-2 w-fit rounded-md text-sm"
                     >authenticate</button
                 >
             </div>
