@@ -67,12 +67,12 @@
             name: "Beauty Osaretin",
             phoneNumber: "09134789078",
             relationship: "Wife",
-            school: {
-                address: ""
-                location: {
-                    state: ""
-                }
-            }
+            // school: {
+            //     address: ""
+            //     location: {
+            //         state: ""
+            //     }
+            // }
         },
         residence: {
             address: "Edo State",
