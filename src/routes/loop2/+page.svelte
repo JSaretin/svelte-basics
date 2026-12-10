@@ -1,6 +1,6 @@
 <script lang="ts">
     let fruits = $state(["Apple", "Orange"]);
-                        [0, 1, ]
+    [0, 1];
     let newFruit = $state("");
 
     function addFruit() {
@@ -53,5 +53,6 @@
         >
             Remove Fruit
         </button> -->
+        
     </div>
 </div>

@@ -19,6 +19,7 @@
 	<a href="/conditional2"> Home Fun</a>
 	<a href="/loop">Loop</a>
 	<a href="/loops">Loop2</a>
+	<a href="/auth-loop">Auth Loop</a>
 	<!-- <a href="/conditional-precious"> Conditional Precious</a>
 	<a href="/condition-test"> Condition Test</a> -->
 </div>
